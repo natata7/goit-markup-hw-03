@@ -1,0 +1,36 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.team-list {
+  list-style: none;
+}
+
+.team-item {
+  text-align: center;
+  background-color: #fff;
+}
+
+.team-name {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #2e2f42;
+}
+
+.team-list {
+  display: flex;
+  gap: 24px;
+}
+
+.team-item {
+  width: calc((100% - 72px) / 4);
+}
+
+.team-info {
+  padding: 32px 16px;
+}
+
+.team-name {
+  margin-bottom: 8px;
+}
